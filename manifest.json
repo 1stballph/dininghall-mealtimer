@@ -1,0 +1,26 @@
+{
+  "name": "CPU Dining Hall Seat Watch",
+  "short_name": "Seat Watch",
+  "description": "Dining hall check-in and seat-timer system for CPU Dining Hall.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101416",
+  "theme_color": "#C08A3E",
+  "categories": ["food", "productivity"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

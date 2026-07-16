@@ -1,6 +1,6 @@
 {
-  "name": "CPU Dining Hall Seat Watch",
-  "short_name": "Seat Watch",
+  "name": "CPU Dining Hall ASAPS",
+  "short_name": "ASAPS",
   "description": "Dining hall check-in and seat-timer system for CPU Dining Hall.",
   "start_url": "./",
   "scope": "./",

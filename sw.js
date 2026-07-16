@@ -1,11 +1,11 @@
-// CPU Dining Hall Seat Watch - Service Worker
+// CPU Dining Hall ASAPS - Service Worker
 // Note: this only caches the WRAPPER shell (this page, its icons, the
 // manifest). The actual app content lives cross-origin inside the
 // iframe (script.google.com), which a same-origin service worker
 // cannot cache or control — that's expected and fine. The wrapper
 // shell caching here is what makes the icon/splash/install-banner
 // appear instantly and lets the OS treat this as an installable PWA.
-const CACHE_NAME = 'seat-watch-v1';
+const CACHE_NAME = 'asaps-v1';
 const ASSETS = [
   './',
   './index.html',
